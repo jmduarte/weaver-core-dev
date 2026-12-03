@@ -1,0 +1,7 @@
+.venv/
+data/
+work/
+*.npz
+# The ONNX models are attached to the GitHub release gloparts-quant-models-v1 on jmduarte/weaver-core-dev:
+#   gh release download gloparts-quant-models-v1 -R jmduarte/weaver-core-dev -D quant/GloParT_v3
+*.onnx

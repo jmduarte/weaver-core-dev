@@ -1,0 +1,2094 @@
+{
+ "models": [
+  [
+   "GloParT v3 (FP32)",
+   "GloParT_v3/model.onnx"
+  ],
+  [
+   "GloParT v3 INT8",
+   "GloParT_v3/model_int8.onnx"
+  ],
+  [
+   "GloParT v3 INT8 (conservative)",
+   "GloParT_v3/model_int8_conservative.onnx"
+  ],
+  [
+   "GloParT v3 FP16",
+   "GloParT_v3/model_fp16.onnx"
+  ]
+ ],
+ "roc": [
+  {
+   "tagger": "Xbb",
+   "title": "H$\\rightarrow$b$\\bar{\\rm b}$ vs QCD",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 174,
+   "n_bkg": 9158,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9927724770504025,
+     "eff@1e-2": 0.8793103448275862,
+     "eff@1e-3": 0.5632183908045977
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9928132679674577,
+     "eff@1e-2": 0.8793103448275862,
+     "eff@1e-3": 0.5574712643678161
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9928264465714294,
+     "eff@1e-2": 0.867816091954023,
+     "eff@1e-3": 0.5632183908045977
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9928684925936246,
+     "eff@1e-2": 0.8793103448275862,
+     "eff@1e-3": 0.5632183908045977
+    }
+   ]
+  },
+  {
+   "tagger": "Xbb",
+   "title": "H$\\rightarrow$b$\\bar{\\rm b}$ vs QCD",
+   "pt": [
+    1000,
+    1500
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 186,
+   "n_bkg": 4148,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9954596592735455,
+     "eff@1e-2": 0.8763440860215054,
+     "eff@1e-3": 0.4946236559139785
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9954674360489832,
+     "eff@1e-2": 0.8655913978494624,
+     "eff@1e-3": 0.5
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9954570670150662,
+     "eff@1e-2": 0.8763440860215054,
+     "eff@1e-3": 0.489247311827957
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.995464843790504,
+     "eff@1e-2": 0.8763440860215054,
+     "eff@1e-3": 0.5
+    }
+   ]
+  },
+  {
+   "tagger": "Xcc",
+   "title": "H$\\rightarrow$c$\\bar{\\rm c}$ vs QCD",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 147,
+   "n_bkg": 9158,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9721361792150799,
+     "eff@1e-2": 0.7074829931972789,
+     "eff@1e-3": 0.3197278911564626
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9721874336107013,
+     "eff@1e-2": 0.7074829931972789,
+     "eff@1e-3": 0.3197278911564626
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9719772163069202,
+     "eff@1e-2": 0.7006802721088435,
+     "eff@1e-3": 0.29931972789115646
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9722260601117495,
+     "eff@1e-2": 0.7074829931972789,
+     "eff@1e-3": 0.32653061224489793
+    }
+   ]
+  },
+  {
+   "tagger": "Xcc",
+   "title": "H$\\rightarrow$c$\\bar{\\rm c}$ vs QCD",
+   "pt": [
+    1000,
+    1500
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 202,
+   "n_bkg": 4148,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9677394330561311,
+     "eff@1e-2": 0.693069306930693,
+     "eff@1e-3": 0.42574257425742573
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9669541327324632,
+     "eff@1e-2": 0.7079207920792079,
+     "eff@1e-3": 0.4207920792079208
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9677382395905936,
+     "eff@1e-2": 0.7079207920792079,
+     "eff@1e-3": 0.4207920792079208
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9676725989860316,
+     "eff@1e-2": 0.693069306930693,
+     "eff@1e-3": 0.42574257425742573
+    }
+   ]
+  },
+  {
+   "tagger": "Xqq",
+   "title": "H$\\rightarrow$q$\\bar{\\rm q}$ vs QCD",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 228,
+   "n_bkg": 9158,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.935619513951947,
+     "eff@1e-2": 0.4298245614035088,
+     "eff@1e-3": 0.16228070175438597
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9355218139255104,
+     "eff@1e-2": 0.42543859649122806,
+     "eff@1e-3": 0.15350877192982457
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9357081144661172,
+     "eff@1e-2": 0.4298245614035088,
+     "eff@1e-3": 0.17105263157894737
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9355026570575818,
+     "eff@1e-2": 0.42543859649122806,
+     "eff@1e-3": 0.16228070175438597
+    }
+   ]
+  },
+  {
+   "tagger": "Xqq",
+   "title": "H$\\rightarrow$q$\\bar{\\rm q}$ vs QCD",
+   "pt": [
+    1000,
+    1500
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 342,
+   "n_bkg": 4148,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9353813858013726,
+     "eff@1e-2": 0.4415204678362573,
+     "eff@1e-3": 0.14912280701754385
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9354793686240674,
+     "eff@1e-2": 0.43859649122807015,
+     "eff@1e-3": 0.13742690058479531
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9352756489423494,
+     "eff@1e-2": 0.4415204678362573,
+     "eff@1e-3": 0.14912280701754385
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9354074675599316,
+     "eff@1e-2": 0.4415204678362573,
+     "eff@1e-3": 0.14912280701754385
+    }
+   ]
+  },
+  {
+   "tagger": "W",
+   "title": "Hadronic W vs QCD",
+   "pt": [
+    400,
+    600
+   ],
+   "msd": [
+    50,
+    140
+   ],
+   "n_sig": 196,
+   "n_bkg": 7861,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9049648354444184,
+     "eff@1e-2": 0.39285714285714285,
+     "eff@1e-3": 0.15306122448979592
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9049907967257631,
+     "eff@1e-2": 0.37755102040816324,
+     "eff@1e-3": 0.12244897959183673
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9045452362346795,
+     "eff@1e-2": 0.37244897959183676,
+     "eff@1e-3": 0.11734693877551021
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9049576960920483,
+     "eff@1e-2": 0.39285714285714285,
+     "eff@1e-3": 0.15306122448979592
+    }
+   ]
+  },
+  {
+   "tagger": "W",
+   "title": "Hadronic W vs QCD",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    50,
+    140
+   ],
+   "n_sig": 412,
+   "n_bkg": 10031,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9366701090696511,
+     "eff@1e-2": 0.5266990291262136,
+     "eff@1e-3": 0.18689320388349515
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9364148324659575,
+     "eff@1e-2": 0.5266990291262136,
+     "eff@1e-3": 0.1820388349514563
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9367823823816073,
+     "eff@1e-2": 0.5266990291262136,
+     "eff@1e-3": 0.18689320388349515
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9366737385948221,
+     "eff@1e-2": 0.529126213592233,
+     "eff@1e-3": 0.18689320388349515
+    }
+   ]
+  },
+  {
+   "tagger": "W",
+   "title": "Hadronic W vs QCD",
+   "pt": [
+    1000,
+    1500
+   ],
+   "msd": [
+    50,
+    140
+   ],
+   "n_sig": 306,
+   "n_bkg": 4546,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9516252167386973,
+     "eff@1e-2": 0.5359477124183006,
+     "eff@1e-3": 0.2581699346405229
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.951368580868335,
+     "eff@1e-2": 0.5359477124183006,
+     "eff@1e-3": 0.25163398692810457
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9517136375007548,
+     "eff@1e-2": 0.5359477124183006,
+     "eff@1e-3": 0.24836601307189543
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9516568469300024,
+     "eff@1e-2": 0.5359477124183006,
+     "eff@1e-3": 0.26143790849673204
+    }
+   ]
+  },
+  {
+   "tagger": "HWW",
+   "title": "H$\\rightarrow$WW 4q vs QCD",
+   "pt": [
+    400,
+    600
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 150,
+   "n_bkg": 7193,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9711849483293944,
+     "eff@1e-2": 0.62,
+     "eff@1e-3": 0.26
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9713082163214237,
+     "eff@1e-2": 0.62,
+     "eff@1e-3": 0.26
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9714676305667547,
+     "eff@1e-2": 0.6266666666666667,
+     "eff@1e-3": 0.25333333333333335
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9711664117892396,
+     "eff@1e-2": 0.62,
+     "eff@1e-3": 0.26
+    }
+   ]
+  },
+  {
+   "tagger": "HWW",
+   "title": "H$\\rightarrow$WW 4q vs QCD",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 593,
+   "n_bkg": 9158,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9649932402746315,
+     "eff@1e-2": 0.6340640809443507,
+     "eff@1e-3": 0.3440134907251265
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.96538085187639,
+     "eff@1e-2": 0.6256323777403036,
+     "eff@1e-3": 0.3406408094435076
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9652072092443434,
+     "eff@1e-2": 0.6306913996627319,
+     "eff@1e-3": 0.342327150084317
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9649943451058005,
+     "eff@1e-2": 0.6340640809443507,
+     "eff@1e-3": 0.3456998313659359
+    }
+   ]
+  },
+  {
+   "tagger": "HWW",
+   "title": "H$\\rightarrow$WW 4q vs QCD",
+   "pt": [
+    1000,
+    1500
+   ],
+   "msd": [
+    60,
+    150
+   ],
+   "n_sig": 475,
+   "n_bkg": 4148,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9670791250063441,
+     "eff@1e-2": 0.6442105263157895,
+     "eff@1e-3": 0.28421052631578947
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9668157133431456,
+     "eff@1e-2": 0.6442105263157895,
+     "eff@1e-3": 0.28842105263157897
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9670725270263413,
+     "eff@1e-2": 0.64,
+     "eff@1e-3": 0.29473684210526313
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9670791250063442,
+     "eff@1e-2": 0.6463157894736842,
+     "eff@1e-3": 0.2863157894736842
+    }
+   ]
+  },
+  {
+   "tagger": "Top",
+   "title": "Hadronic t vs QCD",
+   "pt": [
+    400,
+    600
+   ],
+   "msd": [
+    90,
+    250
+   ],
+   "n_sig": 325,
+   "n_bkg": 6395,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9765340710891923,
+     "eff@1e-2": 0.676923076923077,
+     "eff@1e-3": 0.39076923076923076
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9765393636855716,
+     "eff@1e-2": 0.6738461538461539,
+     "eff@1e-3": 0.38461538461538464
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9766408853070309,
+     "eff@1e-2": 0.68,
+     "eff@1e-3": 0.39076923076923076
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9765465808624526,
+     "eff@1e-2": 0.676923076923077,
+     "eff@1e-3": 0.38769230769230767
+    }
+   ]
+  },
+  {
+   "tagger": "Top",
+   "title": "Hadronic t vs QCD",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    90,
+    250
+   ],
+   "n_sig": 808,
+   "n_bkg": 10866,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9819886219709768,
+     "eff@1e-2": 0.7376237623762376,
+     "eff@1e-3": 0.4430693069306931
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9818894161641454,
+     "eff@1e-2": 0.7425742574257426,
+     "eff@1e-3": 0.43564356435643564
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9819249525725627,
+     "eff@1e-2": 0.7413366336633663,
+     "eff@1e-3": 0.4405940594059406
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9819908999458753,
+     "eff@1e-2": 0.7388613861386139,
+     "eff@1e-3": 0.43935643564356436
+    }
+   ]
+  },
+  {
+   "tagger": "TopFT",
+   "title": "Hadronic t vs QCD (f.t. w/mass)",
+   "pt": [
+    400,
+    600
+   ],
+   "msd": [
+    90,
+    250
+   ],
+   "n_sig": 325,
+   "n_bkg": 6395,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9620217718169243,
+     "eff@1e-2": 0.5784615384615385,
+     "eff@1e-3": 0.30153846153846153
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9627228002646299,
+     "eff@1e-2": 0.5907692307692308,
+     "eff@1e-3": 0.27692307692307694
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9620997173272388,
+     "eff@1e-2": 0.5753846153846154,
+     "eff@1e-3": 0.28615384615384615
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9620855235460396,
+     "eff@1e-2": 0.5813846153846154,
+     "eff@1e-3": 0.30028461538461537
+    }
+   ]
+  },
+  {
+   "tagger": "TopFT",
+   "title": "Hadronic t vs QCD (f.t. w/mass)",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    90,
+    250
+   ],
+   "n_sig": 808,
+   "n_bkg": 10866,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9617061029681101,
+     "eff@1e-2": 0.568069306930693,
+     "eff@1e-3": 0.27722772277227725
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.961800468078282,
+     "eff@1e-2": 0.5668316831683168,
+     "eff@1e-3": 0.28094059405940597
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9616432308609104,
+     "eff@1e-2": 0.568069306930693,
+     "eff@1e-3": 0.2871287128712871
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9617455119338547,
+     "eff@1e-2": 0.5666914191419141,
+     "eff@1e-3": 0.2834096534653465
+    }
+   ]
+  },
+  {
+   "tagger": "WFT",
+   "title": "Hadronic W vs QCD (f.t. w/mass)",
+   "pt": [
+    400,
+    600
+   ],
+   "msd": [
+    50,
+    140
+   ],
+   "n_sig": 196,
+   "n_bkg": 7861,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9069469792751091,
+     "eff@1e-2": 0.3979591836734694,
+     "eff@1e-3": 0.15816326530612246
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9061343911690106,
+     "eff@1e-2": 0.4030612244897959,
+     "eff@1e-3": 0.17857142857142858
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9064589071858231,
+     "eff@1e-2": 0.39285714285714285,
+     "eff@1e-3": 0.15816326530612246
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.906933349602403,
+     "eff@1e-2": 0.39596938775510204,
+     "eff@1e-3": 0.16794183673469387
+    }
+   ]
+  },
+  {
+   "tagger": "WFT",
+   "title": "Hadronic W vs QCD (f.t. w/mass)",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    50,
+    140
+   ],
+   "n_sig": 412,
+   "n_bkg": 10031,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9471388695045359,
+     "eff@1e-2": 0.5194174757281553,
+     "eff@1e-3": 0.21359223300970873
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9467819661960544,
+     "eff@1e-2": 0.5218446601941747,
+     "eff@1e-3": 0.22572815533980584
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.947035670005507,
+     "eff@1e-2": 0.5145631067961165,
+     "eff@1e-3": 0.22815533980582525
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9471733499936603,
+     "eff@1e-2": 0.5169902912621359,
+     "eff@1e-3": 0.22750606796116504
+    }
+   ]
+  },
+  {
+   "tagger": "WFT",
+   "title": "Hadronic W vs QCD (f.t. w/mass)",
+   "pt": [
+    1000,
+    1500
+   ],
+   "msd": [
+    50,
+    140
+   ],
+   "n_sig": 306,
+   "n_bkg": 4546,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9682756369889207,
+     "eff@1e-2": 0.6470588235294118,
+     "eff@1e-3": 0.2875816993464052
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.968535867199204,
+     "eff@1e-2": 0.6601307189542484,
+     "eff@1e-3": 0.29411764705882354
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9683784351106625,
+     "eff@1e-2": 0.6405228758169934,
+     "eff@1e-3": 0.28104575163398693
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9682630567991971,
+     "eff@1e-2": 0.6452941176470589,
+     "eff@1e-3": 0.27857952069716774
+    }
+   ]
+  },
+  {
+   "tagger": "ZFT",
+   "title": "Hadronic Z-like vs QCD (f.t. w/mass)",
+   "pt": [
+    600,
+    1000
+   ],
+   "msd": [
+    50,
+    140
+   ],
+   "n_sig": 109,
+   "n_bkg": 10031,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9726956526510935,
+     "eff@1e-2": 0.6697247706422018,
+     "eff@1e-3": 0.4036697247706422
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.9728547923455636,
+     "eff@1e-2": 0.6972477064220184,
+     "eff@1e-3": 0.3853211009174312
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9728374150226042,
+     "eff@1e-2": 0.6880733944954128,
+     "eff@1e-3": 0.3853211009174312
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9727514430037527,
+     "eff@1e-2": 0.6697247706422018,
+     "eff@1e-3": 0.4037834862385321
+    }
+   ]
+  },
+  {
+   "tagger": "ZFT",
+   "title": "Hadronic Z-like vs QCD (f.t. w/mass)",
+   "pt": [
+    1000,
+    1500
+   ],
+   "msd": [
+    50,
+    140
+   ],
+   "n_sig": 171,
+   "n_bkg": 4546,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "auc": 0.9722421613499946,
+     "eff@1e-2": 0.6783625730994152,
+     "eff@1e-3": 0.2631578947368421
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "auc": 0.972141822513462,
+     "eff@1e-2": 0.6842105263157895,
+     "eff@1e-3": 0.2631578947368421
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "auc": 0.9721302449554006,
+     "eff@1e-2": 0.6783625730994152,
+     "eff@1e-3": 0.2631578947368421
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "auc": 0.9722479501290254,
+     "eff@1e-2": 0.6783625730994152,
+     "eff@1e-3": 0.24105029239766082
+    }
+   ]
+  }
+ ],
+ "mass": [
+  {
+   "category": "Hbb",
+   "title": "H$\\rightarrow$b$\\bar{\\rm b}$",
+   "regression": "generic",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0153,
+     "fwhm": 0.23580000000000012,
+     "eps": 0.5164319248826291,
+     "n": 213
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0144000000000002,
+     "fwhm": 0.24419999999999997,
+     "eps": 0.5023474178403756,
+     "n": 213
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0189,
+     "fwhm": 0.2336999999999998,
+     "eps": 0.5352112676056338,
+     "n": 213
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0159,
+     "fwhm": 0.23729999999999996,
+     "eps": 0.5164319248826291,
+     "n": 213
+    }
+   ]
+  },
+  {
+   "category": "Hbb",
+   "title": "H$\\rightarrow$b$\\bar{\\rm b}$",
+   "regression": "generic",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0051,
+     "fwhm": 0.19379999999999997,
+     "eps": 0.5793103448275863,
+     "n": 290
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.012,
+     "fwhm": 0.19530000000000003,
+     "eps": 0.5862068965517241,
+     "n": 290
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0186000000000002,
+     "fwhm": 0.19350000000000012,
+     "eps": 0.596551724137931,
+     "n": 290
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0048,
+     "fwhm": 0.19409999999999994,
+     "eps": 0.5758620689655173,
+     "n": 290
+    }
+   ]
+  },
+  {
+   "category": "Hbb",
+   "title": "H$\\rightarrow$b$\\bar{\\rm b}$",
+   "regression": "2-prong",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0255,
+     "fwhm": 0.2144999999999999,
+     "eps": 0.5117370892018779,
+     "n": 213
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0237,
+     "fwhm": 0.2156999999999999,
+     "eps": 0.5070422535211268,
+     "n": 213
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0327000000000002,
+     "fwhm": 0.20639999999999992,
+     "eps": 0.49765258215962443,
+     "n": 213
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0261,
+     "fwhm": 0.2136,
+     "eps": 0.5117370892018779,
+     "n": 213
+    }
+   ]
+  },
+  {
+   "category": "Hbb",
+   "title": "H$\\rightarrow$b$\\bar{\\rm b}$",
+   "regression": "2-prong",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0399,
+     "fwhm": 0.21329999999999993,
+     "eps": 0.5586206896551724,
+     "n": 290
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0477,
+     "fwhm": 0.21000000000000008,
+     "eps": 0.5517241379310345,
+     "n": 290
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0390000000000001,
+     "fwhm": 0.2127000000000001,
+     "eps": 0.5620689655172414,
+     "n": 290
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0399,
+     "fwhm": 0.2127,
+     "eps": 0.5586206896551724,
+     "n": 290
+    }
+   ]
+  },
+  {
+   "category": "Hcc",
+   "title": "H$\\rightarrow$c$\\bar{\\rm c}$",
+   "regression": "generic",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0231000000000001,
+     "fwhm": 0.18540000000000012,
+     "eps": 0.5789473684210527,
+     "n": 190
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0219,
+     "fwhm": 0.18540000000000012,
+     "eps": 0.5842105263157895,
+     "n": 190
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0273,
+     "fwhm": 0.19200000000000006,
+     "eps": 0.5842105263157895,
+     "n": 190
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0231000000000001,
+     "fwhm": 0.18419999999999992,
+     "eps": 0.5842105263157895,
+     "n": 190
+    }
+   ]
+  },
+  {
+   "category": "Hcc",
+   "title": "H$\\rightarrow$c$\\bar{\\rm c}$",
+   "regression": "generic",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0351000000000001,
+     "fwhm": 0.16980000000000017,
+     "eps": 0.6468531468531469,
+     "n": 286
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0333,
+     "fwhm": 0.15779999999999983,
+     "eps": 0.6328671328671329,
+     "n": 286
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0339,
+     "fwhm": 0.17010000000000003,
+     "eps": 0.6538461538461539,
+     "n": 286
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0348000000000002,
+     "fwhm": 0.1665000000000001,
+     "eps": 0.6468531468531469,
+     "n": 286
+    }
+   ]
+  },
+  {
+   "category": "Hcc",
+   "title": "H$\\rightarrow$c$\\bar{\\rm c}$",
+   "regression": "2-prong",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0090000000000001,
+     "fwhm": 0.17879999999999996,
+     "eps": 0.6,
+     "n": 190
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0135,
+     "fwhm": 0.18330000000000002,
+     "eps": 0.5947368421052631,
+     "n": 190
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0108000000000001,
+     "fwhm": 0.18930000000000002,
+     "eps": 0.6,
+     "n": 190
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0090000000000001,
+     "fwhm": 0.1785,
+     "eps": 0.6,
+     "n": 190
+    }
+   ]
+  },
+  {
+   "category": "Hcc",
+   "title": "H$\\rightarrow$c$\\bar{\\rm c}$",
+   "regression": "2-prong",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0291000000000001,
+     "fwhm": 0.15480000000000005,
+     "eps": 0.6433566433566433,
+     "n": 286
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0321000000000002,
+     "fwhm": 0.13980000000000004,
+     "eps": 0.6258741258741258,
+     "n": 286
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0315,
+     "fwhm": 0.15870000000000006,
+     "eps": 0.6433566433566433,
+     "n": 286
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0306000000000002,
+     "fwhm": 0.15479999999999994,
+     "eps": 0.6433566433566433,
+     "n": 286
+    }
+   ]
+  },
+  {
+   "category": "Hqq",
+   "title": "H$\\rightarrow$q$\\bar{\\rm q}$",
+   "regression": "generic",
+   "pt": [
+    400,
+    600
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 0.9961000000000001,
+     "fwhm": 0.1764000000000001,
+     "eps": 0.6666666666666666,
+     "n": 51
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 0.9943000000000001,
+     "fwhm": 0.17610000000000003,
+     "eps": 0.6666666666666666,
+     "n": 51
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 0.9976,
+     "fwhm": 0.17610000000000003,
+     "eps": 0.6666666666666666,
+     "n": 51
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 0.9973000000000001,
+     "fwhm": 0.1764,
+     "eps": 0.6666666666666666,
+     "n": 51
+    }
+   ]
+  },
+  {
+   "category": "Hqq",
+   "title": "H$\\rightarrow$q$\\bar{\\rm q}$",
+   "regression": "generic",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0084,
+     "fwhm": 0.16290000000000004,
+     "eps": 0.6603260869565217,
+     "n": 368
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0114,
+     "fwhm": 0.1571999999999999,
+     "eps": 0.654891304347826,
+     "n": 368
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0123000000000002,
+     "fwhm": 0.15870000000000017,
+     "eps": 0.657608695652174,
+     "n": 368
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0087000000000002,
+     "fwhm": 0.16349999999999987,
+     "eps": 0.6657608695652174,
+     "n": 368
+    }
+   ]
+  },
+  {
+   "category": "Hqq",
+   "title": "H$\\rightarrow$q$\\bar{\\rm q}$",
+   "regression": "generic",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0171000000000001,
+     "fwhm": 0.17070000000000018,
+     "eps": 0.706959706959707,
+     "n": 546
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0171000000000001,
+     "fwhm": 0.16889999999999994,
+     "eps": 0.7161172161172161,
+     "n": 546
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0165000000000002,
+     "fwhm": 0.1713,
+     "eps": 0.7124542124542125,
+     "n": 546
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0171000000000001,
+     "fwhm": 0.17070000000000018,
+     "eps": 0.7087912087912088,
+     "n": 546
+    }
+   ]
+  },
+  {
+   "category": "Hqq",
+   "title": "H$\\rightarrow$q$\\bar{\\rm q}$",
+   "regression": "2-prong",
+   "pt": [
+    400,
+    600
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 0.9787000000000001,
+     "fwhm": 0.12839999999999996,
+     "eps": 0.7058823529411765,
+     "n": 51
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 0.9787000000000001,
+     "fwhm": 0.14700000000000002,
+     "eps": 0.7058823529411765,
+     "n": 51
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 0.9793000000000001,
+     "fwhm": 0.13860000000000006,
+     "eps": 0.7058823529411765,
+     "n": 51
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 0.9787000000000001,
+     "fwhm": 0.13380000000000003,
+     "eps": 0.7058823529411765,
+     "n": 51
+    }
+   ]
+  },
+  {
+   "category": "Hqq",
+   "title": "H$\\rightarrow$q$\\bar{\\rm q}$",
+   "regression": "2-prong",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0135,
+     "fwhm": 0.15390000000000004,
+     "eps": 0.6929347826086957,
+     "n": 368
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0171000000000001,
+     "fwhm": 0.15390000000000015,
+     "eps": 0.7065217391304348,
+     "n": 368
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0111,
+     "fwhm": 0.1541999999999999,
+     "eps": 0.6875,
+     "n": 368
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0138,
+     "fwhm": 0.15539999999999987,
+     "eps": 0.6929347826086957,
+     "n": 368
+    }
+   ]
+  },
+  {
+   "category": "Hqq",
+   "title": "H$\\rightarrow$q$\\bar{\\rm q}$",
+   "regression": "2-prong",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0126,
+     "fwhm": 0.17279999999999984,
+     "eps": 0.7362637362637363,
+     "n": 546
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0135,
+     "fwhm": 0.1746000000000002,
+     "eps": 0.7362637362637363,
+     "n": 546
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0126,
+     "fwhm": 0.17400000000000004,
+     "eps": 0.7307692307692307,
+     "n": 546
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0126,
+     "fwhm": 0.17279999999999984,
+     "eps": 0.7344322344322345,
+     "n": 546
+    }
+   ]
+  },
+  {
+   "category": "HWW",
+   "title": "Fully-hadronic H$\\rightarrow$WW",
+   "regression": "generic",
+   "pt": [
+    400,
+    600
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0006,
+     "fwhm": 0.19079999999999986,
+     "eps": 0.6330275229357798,
+     "n": 109
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 0.9958000000000001,
+     "fwhm": 0.19110000000000016,
+     "eps": 0.6422018348623854,
+     "n": 109
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0060000000000002,
+     "fwhm": 0.19590000000000007,
+     "eps": 0.6513761467889908,
+     "n": 109
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0012,
+     "fwhm": 0.19080000000000008,
+     "eps": 0.6422018348623854,
+     "n": 109
+    }
+   ]
+  },
+  {
+   "category": "HWW",
+   "title": "Fully-hadronic H$\\rightarrow$WW",
+   "regression": "generic",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.012,
+     "fwhm": 0.13680000000000003,
+     "eps": 0.7306733167082294,
+     "n": 401
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0081000000000002,
+     "fwhm": 0.13380000000000003,
+     "eps": 0.7306733167082294,
+     "n": 401
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0123000000000002,
+     "fwhm": 0.13350000000000006,
+     "eps": 0.7331670822942643,
+     "n": 401
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0117,
+     "fwhm": 0.13680000000000014,
+     "eps": 0.7281795511221946,
+     "n": 401
+    }
+   ]
+  },
+  {
+   "category": "HWW",
+   "title": "Fully-hadronic H$\\rightarrow$WW",
+   "regression": "generic",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0072,
+     "fwhm": 0.16800000000000004,
+     "eps": 0.658974358974359,
+     "n": 390
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0045000000000002,
+     "fwhm": 0.1635000000000001,
+     "eps": 0.6564102564102564,
+     "n": 390
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0057,
+     "fwhm": 0.1640999999999999,
+     "eps": 0.6615384615384615,
+     "n": 390
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0063,
+     "fwhm": 0.16649999999999987,
+     "eps": 0.6615384615384615,
+     "n": 390
+    }
+   ]
+  },
+  {
+   "category": "HWW",
+   "title": "Fully-hadronic H$\\rightarrow$WW",
+   "regression": "2-prong",
+   "pt": [
+    400,
+    600
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0375,
+     "fwhm": 0.18119999999999992,
+     "eps": 0.6055045871559633,
+     "n": 109
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0390000000000001,
+     "fwhm": 0.1866000000000001,
+     "eps": 0.5963302752293578,
+     "n": 109
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0378,
+     "fwhm": 0.1773,
+     "eps": 0.6055045871559633,
+     "n": 109
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0378,
+     "fwhm": 0.1806000000000001,
+     "eps": 0.6055045871559633,
+     "n": 109
+    }
+   ]
+  },
+  {
+   "category": "HWW",
+   "title": "Fully-hadronic H$\\rightarrow$WW",
+   "regression": "2-prong",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0111,
+     "fwhm": 0.1964999999999999,
+     "eps": 0.6583541147132169,
+     "n": 401
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0114,
+     "fwhm": 0.19830000000000003,
+     "eps": 0.6384039900249376,
+     "n": 401
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.012,
+     "fwhm": 0.19530000000000014,
+     "eps": 0.6683291770573566,
+     "n": 401
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0105,
+     "fwhm": 0.1973999999999999,
+     "eps": 0.6583541147132169,
+     "n": 401
+    }
+   ]
+  },
+  {
+   "category": "HWW",
+   "title": "Fully-hadronic H$\\rightarrow$WW",
+   "regression": "2-prong",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0237,
+     "fwhm": 0.20640000000000003,
+     "eps": 0.6076923076923076,
+     "n": 390
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0234,
+     "fwhm": 0.20310000000000006,
+     "eps": 0.5897435897435898,
+     "n": 390
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0225,
+     "fwhm": 0.20610000000000017,
+     "eps": 0.6025641025641025,
+     "n": 390
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0237,
+     "fwhm": 0.20579999999999998,
+     "eps": 0.6076923076923076,
+     "n": 390
+    }
+   ]
+  },
+  {
+   "category": "Top",
+   "title": "Hadronic t",
+   "regression": "generic",
+   "pt": [
+    400,
+    600
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 0.9760000000000001,
+     "fwhm": 0.19710000000000005,
+     "eps": 0.5617283950617284,
+     "n": 162
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 0.9769000000000001,
+     "fwhm": 0.19710000000000005,
+     "eps": 0.5555555555555556,
+     "n": 162
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 0.9745,
+     "fwhm": 0.2016,
+     "eps": 0.5493827160493827,
+     "n": 162
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 0.9757000000000001,
+     "fwhm": 0.20340000000000003,
+     "eps": 0.5555555555555556,
+     "n": 162
+    }
+   ]
+  },
+  {
+   "category": "Top",
+   "title": "Hadronic t",
+   "regression": "generic",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0060000000000002,
+     "fwhm": 0.30179999999999996,
+     "eps": 0.5471698113207547,
+     "n": 424
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0045000000000002,
+     "fwhm": 0.30479999999999996,
+     "eps": 0.535377358490566,
+     "n": 424
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0060000000000002,
+     "fwhm": 0.30420000000000014,
+     "eps": 0.5377358490566038,
+     "n": 424
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0054,
+     "fwhm": 0.3024,
+     "eps": 0.5471698113207547,
+     "n": 424
+    }
+   ]
+  },
+  {
+   "category": "Top",
+   "title": "Hadronic t",
+   "regression": "2-prong",
+   "pt": [
+    400,
+    600
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0063,
+     "fwhm": 0.48960000000000004,
+     "eps": 0.35802469135802467,
+     "n": 162
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0084,
+     "fwhm": 0.4395000000000001,
+     "eps": 0.3395061728395062,
+     "n": 162
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0042,
+     "fwhm": 0.4881,
+     "eps": 0.35185185185185186,
+     "n": 162
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0087000000000002,
+     "fwhm": 0.4959000000000001,
+     "eps": 0.345679012345679,
+     "n": 162
+    }
+   ]
+  },
+  {
+   "category": "Top",
+   "title": "Hadronic t",
+   "regression": "2-prong",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0861,
+     "fwhm": 0.5882999999999999,
+     "eps": 0.3443396226415094,
+     "n": 424
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0873,
+     "fwhm": 0.5814000000000001,
+     "eps": 0.35141509433962265,
+     "n": 424
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0846,
+     "fwhm": 0.5865000000000001,
+     "eps": 0.33962264150943394,
+     "n": 424
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0861,
+     "fwhm": 0.5861999999999999,
+     "eps": 0.3443396226415094,
+     "n": 424
+    }
+   ]
+  },
+  {
+   "category": "W",
+   "title": "Hadronic W",
+   "regression": "generic",
+   "pt": [
+    400,
+    600
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0036,
+     "fwhm": 0.2100000000000002,
+     "eps": 0.5375,
+     "n": 80
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0006,
+     "fwhm": 0.2058000000000002,
+     "eps": 0.525,
+     "n": 80
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0036,
+     "fwhm": 0.2097,
+     "eps": 0.525,
+     "n": 80
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0039000000000002,
+     "fwhm": 0.20999999999999996,
+     "eps": 0.5375,
+     "n": 80
+    }
+   ]
+  },
+  {
+   "category": "W",
+   "title": "Hadronic W",
+   "regression": "generic",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0123000000000002,
+     "fwhm": 0.18569999999999998,
+     "eps": 0.6337209302325582,
+     "n": 172
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0078,
+     "fwhm": 0.19289999999999996,
+     "eps": 0.627906976744186,
+     "n": 172
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0084,
+     "fwhm": 0.18899999999999983,
+     "eps": 0.627906976744186,
+     "n": 172
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0123000000000002,
+     "fwhm": 0.1853999999999999,
+     "eps": 0.6337209302325582,
+     "n": 172
+    }
+   ]
+  },
+  {
+   "category": "W",
+   "title": "Hadronic W",
+   "regression": "generic",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0072,
+     "fwhm": 0.16649999999999998,
+     "eps": 0.6141732283464567,
+     "n": 127
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0042,
+     "fwhm": 0.17610000000000015,
+     "eps": 0.6377952755905512,
+     "n": 127
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0057,
+     "fwhm": 0.17009999999999992,
+     "eps": 0.6220472440944882,
+     "n": 127
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0072,
+     "fwhm": 0.16620000000000001,
+     "eps": 0.6141732283464567,
+     "n": 127
+    }
+   ]
+  },
+  {
+   "category": "W",
+   "title": "Hadronic W",
+   "regression": "2-prong",
+   "pt": [
+    400,
+    600
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 0.9877,
+     "fwhm": 0.20910000000000006,
+     "eps": 0.5,
+     "n": 80
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 0.9847000000000001,
+     "fwhm": 0.1994999999999999,
+     "eps": 0.5,
+     "n": 80
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 0.9871000000000001,
+     "fwhm": 0.20850000000000013,
+     "eps": 0.5,
+     "n": 80
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 0.9877,
+     "fwhm": 0.20940000000000003,
+     "eps": 0.5,
+     "n": 80
+    }
+   ]
+  },
+  {
+   "category": "W",
+   "title": "Hadronic W",
+   "regression": "2-prong",
+   "pt": [
+    600,
+    1000
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 0.9955,
+     "fwhm": 0.17190000000000005,
+     "eps": 0.6453488372093024,
+     "n": 172
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 0.9925,
+     "fwhm": 0.17520000000000002,
+     "eps": 0.622093023255814,
+     "n": 172
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 0.9922000000000001,
+     "fwhm": 0.17400000000000004,
+     "eps": 0.622093023255814,
+     "n": 172
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 0.9958000000000001,
+     "fwhm": 0.17159999999999997,
+     "eps": 0.6453488372093024,
+     "n": 172
+    }
+   ]
+  },
+  {
+   "category": "W",
+   "title": "Hadronic W",
+   "regression": "2-prong",
+   "pt": [
+    1000,
+    1500
+   ],
+   "fixed_mass": false,
+   "window": 0.08,
+   "rows": [
+    {
+     "model": "GloParT v3 (FP32)",
+     "peak": 1.0150000000000001,
+     "fwhm": 0.13169999999999982,
+     "eps": 0.6850393700787402,
+     "n": 127
+    },
+    {
+     "model": "GloParT v3 INT8",
+     "peak": 1.0108000000000001,
+     "fwhm": 0.14339999999999997,
+     "eps": 0.6850393700787402,
+     "n": 127
+    },
+    {
+     "model": "GloParT v3 INT8 (conservative)",
+     "peak": 1.0174,
+     "fwhm": 0.1353000000000002,
+     "eps": 0.6850393700787402,
+     "n": 127
+    },
+    {
+     "model": "GloParT v3 FP16",
+     "peak": 1.0150000000000001,
+     "fwhm": 0.13169999999999982,
+     "eps": 0.6850393700787402,
+     "n": 127
+    }
+   ]
+  }
+ ]
+}
